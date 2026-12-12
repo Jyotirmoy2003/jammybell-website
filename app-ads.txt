@@ -1,0 +1,4 @@
+# app-ads.txt for Jammy Bell Games
+# Placeholder: add the lines your ad networks give you before relying on ad revenue.
+# Unity Ads: Unity Cloud dashboard > Monetization > app-ads.txt
+# LevelPlay: LevelPlay dashboard > Setup > app-ads.txt
