@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mochi Mail · Jammy Bell Games</title>
+<meta name="description" content="Mochi Mail, a cozy mail-delivery game from Jammy Bell Games.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2b2533;--soft:#5b5268;--acc:#d6336c;--glass:rgba(255,255,255,.28);--glass-edge:rgba(255,255,255,.55)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;min-height:100vh;
+  background:linear-gradient(135deg,#ffd6e5 0%,#e4d4ff 45%,#c9f0ff 100%);background-attachment:fixed;overflow-x:hidden}
+body::before,body::after{content:"";position:fixed;z-index:-1;border-radius:50%;filter:blur(60px);opacity:.7}
+body::before{width:420px;height:420px;background:#ffb3d1;top:-120px;left:-100px}
+body::after{width:480px;height:480px;background:#a9e4ff;bottom:-160px;right:-120px}
+header{text-align:center;padding:56px 16px 36px}
+h1{font:700 clamp(38px,7vw,60px)/1.05 "Baloo 2",system-ui,sans-serif;margin:0 0 8px;color:#3a2a4a}
+h2{font:700 26px/1.2 "Baloo 2",system-ui,sans-serif;margin:0 0 10px}
+header p{margin:0;color:var(--soft);font-size:19px}
+main{max-width:760px;margin:0 auto;padding:8px 16px 64px;display:grid;gap:20px}
+.glass{background:var(--glass);border:1px solid var(--glass-edge);border-radius:24px;padding:26px 28px;
+  -webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%);
+  box-shadow:0 8px 32px rgba(90,60,130,.18), inset 0 1px 0 rgba(255,255,255,.6)}
+.glass p{margin:0 0 10px}
+.glass p:last-child{margin-bottom:0}
+ul{margin:0;padding-inline-start:22px}li{margin:6px 0}
+.badge{display:inline-block;font-size:13px;font-weight:700;padding:3px 12px;border-radius:99px;background:rgba(255,255,255,.6);color:var(--acc);margin-bottom:10px}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:10px 18px;border-radius:99px;text-decoration:none;font-weight:700;color:var(--acc);
+  background:rgba(255,255,255,.55);border:1px solid var(--glass-edge)}
+.banner{width:100%;max-width:760px;display:block;margin:0 auto;border-radius:24px;box-shadow:0 8px 32px rgba(90,60,130,.18);border:1px solid var(--glass-edge)}
+.btn:hover{background:rgba(255,255,255,.8)}
+.btn.off{color:var(--soft);opacity:.7;cursor:default}
+a{color:var(--acc)}
+footer{color:var(--soft);font-size:14px;text-align:center;padding:0 16px 40px}
+</style>
+</head>
+<body>
+<header>
+<span class="badge">Coming soon</span>
+<h1>Mochi Mail</h1>
+<p>Fling, bounce and stick your way through a pastel floating world.</p>
+</header>
+<main>
+
+<img class="banner" src="../assets/feature_1024x500.png" alt="Mochi Mail banner: Mochi the pink mochi with the Mochi Mail logo and Fling. Bounce. Deliver!">
+
+<section class="glass">
+<h2>The story</h2>
+<p>Mochi is a squishy little mail carrier with a very big job: every letter in the floating world has to reach its door. Some islands are high, some are far, and the wind never quite cooperates.</p>
+<p>Use Mochi's bounce and stickiness to get from one letter to the next, one level at a time.</p>
+</section>
+
+<section class="glass">
+<h2>Controls</h2>
+<ul>
+<li><strong>Drag and release</strong> to aim and fling Mochi.</li>
+<li><strong>Bounce</strong> off bouncy surfaces to reach higher places.</li>
+<li><strong>Stick</strong> to walls and ledges to stop and plan your next move.</li>
+</ul>
+</section>
+
+<section class="glass">
+<h2>Features</h2>
+<ul>
+<li>Levels with stars to collect and unlock new ones</li>
+<li>Music, sound and vibration settings</li>
+<li>A short tutorial at launch</li>
+<li>Optional rewarded ads on Android, never required</li>
+<li>No accounts, no sign-up, no in-app purchases</li>
+</ul>
+</section>
+
+<section class="glass">
+<h2>Where to play</h2>
+<p>Coming soon on Android. The game can also be played in a web browser, for example on CrazyGames.</p>
+<div class="links" style="margin-top:14px">
+<span class="btn off">Android: coming soon</span>
+<span class="btn off">Browser: coming soon</span>
+</div>
+</section>
+
+<section class="glass">
+<h2>Privacy and contact</h2>
+<p>Read how the game handles data in our <a href="../mochi-mail/privacy.html">Mochi Mail privacy policy</a>.</p>
+<p>Questions or feedback: <a href="mailto:Jyotiff59@gmail.com">Jyotiff59@gmail.com</a></p>
+</section>
+
+<div class="links">
+<a class="btn" href="../index.html">← All games</a>
+</div>
+</main>
+<footer>© 2026 Jammy Bell Games</footer>
+</body>
+</html>

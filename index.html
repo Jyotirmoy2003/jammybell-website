@@ -7,46 +7,113 @@
 <meta name="description" content="Jammy Bell Games is a small indie studio making cozy, colourful mobile games for Android.">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fff;--ink:#2b2533;--soft:#6b6378;--band:#ffd6e5;--card:#f6f1ff;--acc:#d6336c}
+:root{
+  --ink:#2b2533;--soft:#5b5268;--acc:#d6336c;
+  --glass:rgba(255,255,255,.28);--glass-edge:rgba(255,255,255,.55);
+}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif}
-header{background:var(--band);padding:64px 16px 56px;text-align:center}
-h1{font:700 clamp(36px,7vw,56px)/1.05 "Baloo 2",system-ui,sans-serif;margin:0 0 8px}
+body{
+  margin:0;color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;min-height:100vh;
+  background:linear-gradient(135deg,#ffd6e5 0%,#e4d4ff 45%,#c9f0ff 100%);
+  background-attachment:fixed;overflow-x:hidden;
+}
+/* soft colour blobs so the glass has something to blur */
+body::before,body::after{content:"";position:fixed;z-index:-1;border-radius:50%;filter:blur(60px);opacity:.7}
+body::before{width:420px;height:420px;background:#ffb3d1;top:-120px;left:-100px}
+body::after{width:480px;height:480px;background:#a9e4ff;bottom:-160px;right:-120px}
+
+header{text-align:center;padding:72px 16px 48px}
+.logo{width:112px;height:112px;display:block;margin:0 auto 14px;filter:drop-shadow(0 8px 16px rgba(90,60,130,.25))}
+.about{margin:0 0 48px}
+.about p{margin:0 0 12px;color:var(--soft)}
+.about p:last-child{margin-bottom:0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-top:18px}
+.fact{background:var(--glass);border:1px solid var(--glass-edge);border-radius:18px;padding:16px 18px;
+  -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+.fact strong{display:block;font:700 18px/1.2 "Baloo 2",system-ui,sans-serif;color:var(--ink);margin-bottom:4px}
+.fact span{color:var(--soft);font-size:15px}
+h1{font:700 clamp(38px,7vw,60px)/1.05 "Baloo 2",system-ui,sans-serif;margin:0 0 8px;color:#3a2a4a}
 h2{font:700 26px/1.2 "Baloo 2",system-ui,sans-serif;margin:0 0 6px}
 header p{margin:0;color:var(--soft);font-size:19px}
-main{max-width:900px;margin:0 auto;padding:40px 16px 64px}
-.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin:16px 0 48px}
-.game{background:var(--card);border-radius:20px;padding:24px}
-.game p{margin:6px 0 14px;color:var(--soft)}
-.game a{color:var(--acc);font-weight:700;margin-right:14px}
-.soon{display:inline-block;background:var(--band);color:var(--acc);font-weight:700;font-size:14px;border-radius:99px;padding:2px 12px}
+main{max-width:960px;margin:0 auto;padding:16px 16px 64px}
+.section-title{margin:8px 0 18px}
+
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:24px}
+
+/* glass card */
+.card{
+  position:relative;display:flex;flex-direction:column;gap:6px;
+  padding:26px;border-radius:24px;text-decoration:none;color:var(--ink);
+  background:var(--glass);
+  border:1px solid var(--glass-edge);
+  -webkit-backdrop-filter:blur(16px) saturate(160%);
+  backdrop-filter:blur(16px) saturate(160%);
+  box-shadow:0 8px 32px rgba(90,60,130,.18), inset 0 1px 0 rgba(255,255,255,.6);
+  transition:transform .2s ease, box-shadow .2s ease, background .2s ease;
+}
+.card:hover,.card:focus-visible{
+  transform:translateY(-4px);
+  background:rgba(255,255,255,.4);
+  box-shadow:0 16px 40px rgba(90,60,130,.25), inset 0 1px 0 rgba(255,255,255,.7);
+  outline:none;
+}
+.card p{margin:0;color:var(--soft)}
+.card .art{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:16px;margin-bottom:8px;border:1px solid var(--glass-edge)}
+.card .more{margin-top:14px;color:var(--acc);font-weight:700}
+.badge{
+  align-self:flex-start;font-size:13px;font-weight:700;padding:3px 12px;border-radius:99px;
+  background:rgba(255,255,255,.6);color:var(--acc);
+}
+
+.contact{
+  margin-top:48px;padding:22px 26px;border-radius:24px;background:var(--glass);
+  border:1px solid var(--glass-edge);
+  -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
+}
 a{color:var(--acc)}
 footer{color:var(--soft);font-size:14px;text-align:center;padding:24px 16px 40px}
 </style>
 </head>
 <body>
 <header>
+<img class="logo" src="assets/logo.svg" alt="Jammy Bell Games logo">
 <h1>Jammy Bell Games</h1>
 <p>A small indie studio making cozy, colourful mobile games.</p>
 </header>
 <main>
-<h2>Our games</h2>
+<section class="glass-about about contact" style="margin-top:0">
+<h2>About us</h2>
+<p>Jammy Bell Games is a small indie studio building cozy, colourful games for Android. We make fun, easy-to-pick-up games that you can enjoy in short bursts or play for hours.</p>
+<p>Our games are built around simple controls, relaxing progress and a bit of discovery. We keep things light: no accounts to create for our games, and no data collected beyond what the game needs. Each game has its own page with the story, controls and where to play.</p>
+<div class="facts">
+  <div class="fact"><strong>Platform</strong><span>Android (Google Play)</span></div>
+  <div class="fact"><strong>Style</strong><span>Cozy, colourful, easy to play</span></div>
+  <div class="fact"><strong>Games</strong><span>2 so far, more on the way</span></div>
+</div>
+</section>
+
+<h2 class="section-title">Our games</h2>
 <div class="games">
-  <div class="game">
+  <a class="card" href="games/mochi-mail.html">
+    <img class="art" src="assets/feature_1024x500.png" alt="Mochi Mail">
+    <span class="badge">Coming soon</span>
     <h2>Mochi Mail</h2>
-    <span class="soon">Coming soon</span>
-    <p>Help Mochi, a squishy little mail carrier, fling, bounce and stick her way across a pastel floating world to deliver every letter.</p>
-    <a href="mochi-mail/privacy.html">Privacy policy</a>
-  </div>
-  <div class="game">
+    <p>Help Mochi, a squishy little mail carrier, fling, bounce and stick her way across a pastel floating world.</p>
+    <span class="more">See the game →</span>
+  </a>
+  <a class="card" href="games/field-frenzy.html">
+    <img class="art" src="assets/Field_Frenzy.png" alt="Field Frenzy">
+    <span class="badge">Out now on Google Play</span>
     <h2>Field Frenzy</h2>
-    <p>Available now on Google Play.</p>
-    <a href="https://play.google.com/store/apps/details?id=com.CuberGamingStudio.Field_Frenzy">Get it on Google Play</a>
-  </div>
+    <p>Our first game is out now on Android. Tap the card to see the story, controls and where to get it.</p>
+    <span class="more">See the game →</span>
+  </a>
 </div>
 
+<section class="contact" style="margin-top:48px">
 <h2>Contact</h2>
-<p>Questions, feedback or bug reports: <a href="mailto:Jyotiff59@gmail.com">Jyotiff59@gmail.com</a></p>
+<p style="margin:0;color:var(--soft)">Questions, feedback or bug reports: <a href="mailto:Jyotiff59@gmail.com">Jyotiff59@gmail.com</a></p>
+</section>
 </main>
 <footer>© 2026 Jammy Bell Games</footer>
 </body>

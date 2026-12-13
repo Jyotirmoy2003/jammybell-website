@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -10 200 210" role="img" aria-label="Jammy Bell Games logo">
+  <!-- cherry stem and leaf -->
+  <path d="M100 10 Q104 -2 120 -6" fill="none" stroke="#3b7a3b" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="118" cy="-2" rx="11" ry="6" fill="#4caf50" transform="rotate(-20 118 -2)"/>
+  <!-- cherry sitting on the bell top -->
+  <circle cx="100" cy="22" r="13" fill="#d6336c"/>
+  <path d="M94 14 C92 17 92 20 93 22" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  <!-- bell body -->
+  <path d="M100 36 C60 36 50 74 50 112 L38 142 L162 142 L150 112 C150 74 140 36 100 36 Z" fill="#d6336c"/>
+  <path d="M72 70 C70 86 68 100 66 116" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity=".55"/>
+  <!-- rim and clapper -->
+  <rect x="32" y="138" width="136" height="16" rx="8" fill="#a81f51"/>
+  <circle cx="100" cy="166" r="12" fill="#ffd6e5"/>
+</svg>
