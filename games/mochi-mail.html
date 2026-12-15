@@ -15,6 +15,7 @@ body::before,body::after{content:"";position:fixed;z-index:-1;border-radius:50%;
 body::before{width:420px;height:420px;background:#ffb3d1;top:-120px;left:-100px}
 body::after{width:480px;height:480px;background:#a9e4ff;bottom:-160px;right:-120px}
 header{text-align:center;padding:56px 16px 36px}
+.logo{width:min(300px,70vw);display:block;margin:0 auto 14px;filter:drop-shadow(0 8px 16px rgba(90,60,130,.25))}
 h1{font:700 clamp(38px,7vw,60px)/1.05 "Baloo 2",system-ui,sans-serif;margin:0 0 8px;color:#3a2a4a}
 h2{font:700 26px/1.2 "Baloo 2",system-ui,sans-serif;margin:0 0 10px}
 header p{margin:0;color:var(--soft);font-size:19px}
@@ -38,6 +39,7 @@ footer{color:var(--soft);font-size:14px;text-align:center;padding:0 16px 40px}
 </head>
 <body>
 <header>
+<img class="logo" src="../assets/mochi_mail_logo.png" alt="Mochi Mail logo">
 <span class="badge">Coming soon</span>
 <h1>Mochi Mail</h1>
 <p>Fling, bounce and stick your way through a pastel floating world.</p>
