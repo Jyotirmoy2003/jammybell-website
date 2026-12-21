@@ -38,7 +38,10 @@ header p{margin:0;color:var(--soft);font-size:19px}
 main{max-width:960px;margin:0 auto;padding:16px 16px 64px}
 .section-title{margin:8px 0 18px}
 
+/* game cards grid: auto-fit columns by default (min 270px each) */
 .games{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:24px}
+/* on wide screens (900px+) force exactly two columns */
+@media(min-width:900px){.games{grid-template-columns:repeat(2,1fr)}}
 
 /* glass card */
 .card{
@@ -88,12 +91,22 @@ footer{color:var(--soft);font-size:14px;text-align:center;padding:24px 16px 40px
 <div class="facts">
   <div class="fact"><strong>Platform</strong><span>Android (Google Play)</span></div>
   <div class="fact"><strong>Style</strong><span>Cozy, colourful, easy to play</span></div>
-  <div class="fact"><strong>Games</strong><span>3 so far, more on the way</span></div>
+  <!-- count updated from 3 to 4 when Pichudak was added -->
+  <div class="fact"><strong>Games</strong><span>4 so far, more on the way</span></div>
 </div>
 </section>
 
 <h2 class="section-title">Our games</h2>
 <div class="games">
+  <!-- NEW: Pichudak card. Unlike the other cards it links to an external website
+       (opens in a new tab) instead of an in-site game page. -->
+  <a class="card" href="https://pichudakk.netlify.app/" target="_blank" rel="noopener">
+    <img class="art" style="object-position:left" src="assets/Pichudak_card_wide_with_title.jpg" alt="Pichudak title beside a glowing lantern and a barred window with the moon behind it">
+    <span class="badge">Upcoming. Work in progress</span>
+    <h2>Pichudak</h2>
+    <p>You came to stay for a few days. Something is glad you did. Pichudak is a slow, quiet first-person horror game set in an old Bengali family house.</p>
+    <span class="more">Visit the Pichudak website →</span>
+  </a>
   <a class="card" href="games/bad-chemistry.html">
     <img class="art" src="assets/bad_chemistry_menu.png" alt="Bad Chemistry">
     <span class="badge">Coming soon</span>
