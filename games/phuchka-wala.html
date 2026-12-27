@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phuchka Wala · Jammy Bell Games</title>
+<meta name="description" content="Phuchka Wala, a funny one-thumb cooking game about running a phuchka (pani puri) stall in Kolkata, from Jammy Bell Games.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2b2533;--soft:#5b5268;--acc:#d6336c;--glass:rgba(255,255,255,.28);--glass-edge:rgba(255,255,255,.55)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;min-height:100vh;
+  background:linear-gradient(135deg,#ffd6e5 0%,#e4d4ff 45%,#c9f0ff 100%);background-attachment:fixed;overflow-x:hidden}
+body::before,body::after{content:"";position:fixed;z-index:-1;border-radius:50%;filter:blur(60px);opacity:.7}
+body::before{width:420px;height:420px;background:#ffb3d1;top:-120px;left:-100px}
+body::after{width:480px;height:480px;background:#a9e4ff;bottom:-160px;right:-120px}
+header{text-align:center;padding:56px 16px 36px}
+.logo{width:min(340px,75vw);display:block;margin:0 auto 14px;filter:drop-shadow(0 8px 16px rgba(90,60,130,.25))}
+h1{font:700 clamp(38px,7vw,60px)/1.05 "Baloo 2",system-ui,sans-serif;margin:0 0 8px;color:#3a2a4a}
+h2{font:700 26px/1.2 "Baloo 2",system-ui,sans-serif;margin:0 0 10px}
+header p{margin:0;color:var(--soft);font-size:19px}
+main{max-width:760px;margin:0 auto;padding:8px 16px 64px;display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.glass{background:var(--glass);border:1px solid var(--glass-edge);border-radius:24px;padding:26px 28px;
+  -webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%);
+  box-shadow:0 8px 32px rgba(90,60,130,.18), inset 0 1px 0 rgba(255,255,255,.6)}
+.glass p{margin:0 0 10px}
+.glass p:last-child{margin-bottom:0}
+ul{margin:0;padding-inline-start:22px}li{margin:6px 0}
+.badge{display:inline-block;font-size:13px;font-weight:700;padding:3px 12px;border-radius:99px;background:rgba(255,255,255,.6);color:var(--acc);margin-bottom:10px}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:10px 18px;border-radius:99px;text-decoration:none;font-weight:700;color:var(--acc);
+  background:rgba(255,255,255,.55);border:1px solid var(--glass-edge)}
+.banner{width:100%;max-width:760px;display:block;margin:0 auto;border-radius:24px;box-shadow:0 8px 32px rgba(90,60,130,.18);border:1px solid var(--glass-edge)}
+.btn:hover{background:rgba(255,255,255,.8)}
+.btn.off{color:var(--soft);opacity:.7;cursor:default}
+/* the eight store slides joined into one street: scroll it sideways */
+.street{overflow-x:auto;border-radius:18px;border:1px solid var(--glass-edge);margin-top:14px;scrollbar-width:thin}
+.street img{display:block;height:min(420px,60vh);width:auto;max-width:none}
+.hint{font-size:14px;color:var(--soft);margin-top:8px}
+.credits{font-size:15px;color:var(--soft)}
+a{color:var(--acc)}
+footer{color:var(--soft);font-size:14px;text-align:center;padding:0 16px 40px}
+</style>
+</head>
+<body>
+<header>
+<img class="logo" src="../assets/phuchka_wala_logo.png" alt="Phuchka Wala logo, in Bengali and English">
+<span class="badge">Play free in your browser · Coming soon on Google Play</span>
+<h1>Phuchka Wala</h1>
+<p>Crack, fill, dip, serve! Run a funny phuchka stall in Kolkata.</p>
+</header>
+<main>
+
+<img class="banner" src="../assets/phuchka_wala_feature.jpg" alt="Phuchka Wala banner: a smiling phuchka with chillies on its head, a groom, a ghost and a king in front of a Kolkata street">
+
+<section class="glass">
+<h2>The story</h2>
+<p>Dada, ek plate phuchka! The evening crowd is here and everyone wants phuchka right now. Crack the shell, fill it with spicy aloo, dip it in tangy tok jol and hand it over before they lose patience.</p>
+<p>Some want it mild, some want it so jhal that they cry. Buy your shells every morning, keep the crowd happy and try not to give away so much free fau that you go bankrupt. Call it phuchka, pani puri or golgappa. Just don't keep them waiting!</p>
+<div class="street" tabindex="0" aria-label="Screenshots of Phuchka Wala, scroll sideways">
+<img src="../assets/phuchka_wala_street.jpg" alt="Eight screenshots of the game joined into one long Kolkata street: the menu, serving customers, mild or super jhal orders, the morning bazaar, strange guests and stall upgrades" loading="lazy">
+</div>
+<p class="hint">Scroll sideways to walk down the street.</p>
+</section>
+
+<section class="glass">
+<h2>How to play</h2>
+<ul>
+<li><strong>Tap the shell</strong> to crack it.</li>
+<li><strong>Hold a bowl</strong> to fill it: mild, medium or hot aloo.</li>
+<li><strong>Hold the pot</strong> to dip it in tok jol. Too long and it goes soft.</li>
+<li><strong>Tap the customer</strong> to serve. Hold a customer to hear the order again.</li>
+</ul>
+</section>
+
+<section class="glass">
+<h2>Features</h2>
+<ul>
+<li>13 funny customers, among them a groom late for his wedding, a food vlogger, a ghost and a king</li>
+<li>Buy your shells every morning; buy badly, or give away too much free fau, and you can go bankrupt</li>
+<li>20 things to buy: crisper shells, an old radio, benches, a helper boy, a stall cat and more</li>
+<li>Extra dishes: dahi phuchka, churmur and aloo dum</li>
+<li>Rain, load-shedding and Pujo nights</li>
+<li>One thumb, short days, plays offline, no account</li>
+<li>Free. The Android version shows ads; the browser version has none</li>
+</ul>
+</section>
+
+<section class="glass">
+<h2>Where to play</h2>
+<p>Play Phuchka Wala free in your browser on itch.io, with no ads. The Android version is coming soon on Google Play.</p>
+<div class="links" style="margin-top:14px">
+<a class="btn" href="https://jyotirmoy.itch.io/phuchka-wala">Play on itch.io</a>
+<span class="btn off">Google Play: coming soon</span>
+</div>
+</section>
+
+<section class="glass">
+<h2>Music credits</h2>
+<ul class="credits">
+<li>"Fluffing a Duck" by Kevin MacLeod (<a href="https://incompetech.com">incompetech.com</a>), licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Edited.</li>
+<li>"Dhaak beats from Kolkata - Durga Puja Durga Pujo" by AnneshaGhosh (<a href="https://freesound.org">freesound.org</a>), licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Edited.</li>
+</ul>
+</section>
+
+<section class="glass">
+<h2>Privacy and contact</h2>
+<p>Read how the game handles data, including ads on Android, in our <a href="../phuchka-wala/privacy.html">Phuchka Wala privacy policy</a>.</p>
+<p>Questions or feedback: <a href="mailto:Jyotiff59@gmail.com">Jyotiff59@gmail.com</a></p>
+</section>
+
+<div class="links">
+<a class="btn" href="../index.html">← All games</a>
+</div>
+</main>
+<footer>© 2026 Jammy Bell Games</footer>
+</body>
+</html>
